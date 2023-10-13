@@ -1,4 +1,4 @@
-# Driver L298N
+# •Driver L298N
 ##  Módulo Controlador de Motores L298N
 El módulo L298N es un motor driver con un doble puente H que nos permite manejar dos motores DC o un motor paso a paso bipolar de entre 5V y 35V y de hasta 2 amperios, controlando la velocidad y el sentido de giro de nuestros motores y compatible con cualquier placa arduino y pinguino.
 
@@ -23,7 +23,7 @@ El módulo L298N se controla desde una bornera de 6 pines. Los pines IN1, IN2 co
 
 Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad de los motores ingresando una señal PWM. Si no deseamos controlar la velocidad del motor debemos conectar el jumper, por el contrario, si queremos controlar la velocidad debermos retirar el jumper.
 
-# Driver L9110
+# •Driver L9110
 ##  Módulo Controlador de Motores L9110
 
 El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores.
