@@ -1,6 +1,6 @@
 # •Driver L298N
 ##  Módulo Controlador de Motores L298N
-El módulo L298N es un motor driver con un doble puente H que nos permite manejar dos motores DC o un motor paso a paso bipolar de entre 5V y 35V y de hasta 2 amperios, controlando la velocidad y el sentido de giro de nuestros motores, compatible con cualquier placa arduino y pinguino, y valiendo aproximadamente unos 3 dólares.
+El módulo L298N es un motor driver con un doble puente H que nos permite manejar dos motores DC o un motor paso a paso bipolar de entre 5V y 35V y de hasta 2 amperios, controlando la velocidad y el sentido de giro de nuestros motores, compatible con cualquier placa arduino, pinguino y Raspberry Pi, y valiendo aproximadamente unos 3 dólares.
 
 El módulo contiene además un regulador de voltaje de 5V (regulador LM7805) y un jumper que activa el regulador, lo que nos permite alimentar el módulo de 2 maneras diferentes dependiendo del voltaje que necesiten nuestros motores para funcionar.
 ## Partes de un L298N
@@ -63,7 +63,7 @@ Librería para usar el driver de motores L9110 con 4 pines de control. Los archi
 5. nombredelobjeto.brake(t); // detiene durante un tiempo t los dos motores
 
 # •Shield Ardumoto
-El módulo Shield Ardumoto es un módulo L298N premontado en una shield de Sparkfun para Arduino, donde las líneas de control ya están cableadas en las pistas de la shield, siendo mas compacto e igual al modulo L298N, una vez puesta sobre un Arduino UNO o un microcontrolador similar a este sólo hay que conectar la alimentación y los motores, llegando a valer aproximadamente unos 6 dólares.
+El módulo Shield Ardumoto es un módulo [L298N](#driver-l298n) premontado en una shield de Sparkfun para Arduino, donde las líneas de control ya están cableadas en las pistas de la shield, siendo mas compacto y teniendo un funcionamiento igual al modulo [L298N](#driver-l298n), una vez puesta sobre un Arduino UNO o un microcontrolador similar a este sólo hay que conectar la alimentación y los motores, llegando a valer aproximadamente unos 6 dólares.
 
 ![image](https://github.com/Santino123121/ArduinoMotores/assets/147212080/16abd026-c37a-4068-9a0f-23f86e4f5b93)
 
