@@ -56,7 +56,7 @@ El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B 
 * [L9110.h](https://github.com/felixstdp/sapoconcho/blob/master/L9110.h)
 
 Librería para usar el driver de motores L9110 con 4 pines de control. Los archivos de librería L9110.h y L9110.cpp deben estar en la carpeta de librerías personales de Arduino.Las funciones de esa librería son L9110:
-1. nombredelobjeto(IN1, IN2, IN3, IN4, ENA, ENB); // para crear el objeto que se usará luego declarando los pines de Arduino:
+1. nombredelobjeto(aia, aib, bia, bib); // para crear el objeto que se usará luego declarando los pines de Arduino:
 2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atras con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o nevativo para girar a derecha e izquierda)
