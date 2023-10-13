@@ -1,6 +1,6 @@
 # •Driver L298N
 ##  Módulo Controlador de Motores L298N
-El módulo L298N es un motor driver con un doble puente H que nos permite manejar dos motores DC o un motor paso a paso bipolar de entre 5V y 35V y de hasta 2 amperios, controlando la velocidad y el sentido de giro de nuestros motores y compatible con cualquier placa arduino y pinguino.
+El módulo L298N es un motor driver con un doble puente H que nos permite manejar dos motores DC o un motor paso a paso bipolar de entre 5V y 35V y de hasta 2 amperios, controlando la velocidad y el sentido de giro de nuestros motores, compatible con cualquier placa arduino y pinguino, y valiendo aproximadamente unos 3 dolares.
 
 El módulo contiene además un regulador de voltaje de 5V (regulador LM7805) y un jumper que activa el regulador, lo que nos permite alimentar el módulo de 2 maneras diferentes dependiendo del voltaje que necesiten nuestros motores para funcionar.
 ## Partes de un L298N
@@ -36,7 +36,7 @@ Librería para usar el driver de motores L298N con 6 pines de control. Los archi
 # •Driver L9110
 ##  Módulo Controlador de Motores L9110
 
-El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores.
+El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores, compatible con cualquier placa arduino y valiendo aproximadamente unos 2 dolares.
 
 ## Partes de un L9110
 ![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/d3f961c0-1837-45cf-9c09-3afe8b0c800a)
