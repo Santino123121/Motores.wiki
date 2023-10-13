@@ -24,19 +24,23 @@ El módulo L298N se controla desde una bornera de 6 pines. Los pines IN1, IN2 co
 Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad de los motores ingresando una señal PWM. Si no deseamos controlar la velocidad del motor debemos conectar el jumper, por el contrario, si queremos controlar la velocidad debermos retirar el jumper.
 
 # Driver L9110
-##  Motores de corriente continua
-Los motores de corriente continua (motores DC) son unos de los actuadores más comunes. Su funcionamiento se basa en el alineamiento de dos campos magnéticos.
+##  Módulo Controlador de Motores L9110
 
-El estator, la parte fija del motor, dispone de un imán permanente que genera un campo magnético en el interior del motor.
+El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores.
 
-En su interior introducimos una espira y hacemos circular una corriente eléctrica, con lo que se genera un campo magnético. El desfase angular entre ambos campos magnéticos genera un par de giro, que hace que el rotor gire hasta que los dos campos magnéticos se alineen.
+## Partes de un L9110
+![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/d3f961c0-1837-45cf-9c09-3afe8b0c800a)
 
-![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/392a190b-09fa-4254-b0a1-edb9e0759b47)
+La típica placa doble tiene cuatro fichas para atornillar los cables de los motores y seis pines:
 
-Cuando ambos campos magnéticos estuvieran alineados el motor se pararía. Para que el motor gire continuamente vamos a invertir uno de los campos magnéticos, para lo cuál necesitamos invertir el sentido de la corriente que atraviesa la espira.
+* Dos de control PWM para el motor A (A-IA, A-IB).
+* Dos para el motor B (idem, B-IA, B-IB).
+* Dos de alimentación desde las pilas o baterías (VCC, GND).
 
-Para ello los motores DC los contactos que alimentan la espira están constituidos por un anillo partido que desliza sobre unos contactos eléctricos que rozan contra el mismo, transmitiendo la electricidad. Al anillo divido unido al eje se le denomina colector de delgas, mientras que a los contactos deslizantes se les denomina escobillas.
+## Control del Módulo L9110
 
-Al pasar un cierto ángulo las escobillas pasaran de una delga a la siguiente. Esto provoca la inversión de la corriente en la espira. De esta forma el conjunto escobillas – colector de delgas actúa como un inversor mecánico y permite al motor girar de forma continua.
+El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B corresponden a las entradas de la bornera del MOTOR A (OUT1 y OUT2). Mientras que B-1A, B-1B permiten controlar las entradas de la bornera del MOTOR B (OUT3 y OUT4) respectivamente.
 
-La ventaja de este sistema es que la sincronización es siempre perfecta independientemente de la velocidad y par ejercidos, ya que es el propio ángulo de giro del motor el que marca la inversión de la corriente. El lado negativo es que el rozamiento supone una pérdida de eficiencia y reducen la vida útil del motor.
+### Librerias del Módulo L9110
+* L9110.cpp 
+* L9110.h
