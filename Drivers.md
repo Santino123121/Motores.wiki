@@ -24,6 +24,7 @@ El módulo L298N se controla desde una bornera de 6 pines. Los pines IN1, IN2 co
 Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad de los motores ingresando una señal PWM. Si no deseamos controlar la velocidad del motor debemos conectar el jumper, por el contrario, si queremos controlar la velocidad debermos retirar el jumper.
 
 ### Librería del Módulo L298N
+Arduino:
 * [L298N.cpp](https://github.com/felixstdp/drivers/blob/master/L298N/L298N.cpp)
 * [L298N.h](https://github.com/felixstdp/drivers/blob/master/L298N/L298N.h)
 
@@ -36,7 +37,7 @@ Librería para usar el driver de motores L298N con 6 pines de control. Los archi
 # •Driver L9110
 ##  Módulo Controlador de Motores L9110
 
-El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores, compatible con cualquier placa arduino y valiendo aproximadamente unos 3 dolares.
+El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores, compatible con cualquier placa arduino y Raspberry Pi,y valiendo aproximadamente unos 3 dolares.
 
 ## Partes de un L9110
 ![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/d3f961c0-1837-45cf-9c09-3afe8b0c800a)
@@ -52,6 +53,7 @@ La típica placa doble tiene cuatro fichas para atornillar los cables de los mot
 El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B corresponden a las entradas de la bornera del MOTOR A (OUT1 y OUT2). Mientras que B-1A, B-1B permiten controlar las entradas de la bornera del MOTOR B (OUT3 y OUT4) respectivamente.
 
 ### Librería del Módulo L9110
+Arduino:
 * [L9110.cpp](https://github.com/felixstdp/sapoconcho/blob/master/L9110.cpp)
 * [L9110.h](https://github.com/felixstdp/sapoconcho/blob/master/L9110.h)
 
