@@ -44,7 +44,7 @@ El módulo L9110 es un motor driver con un doble puente H que nos permite maneja
 La típica placa doble tiene cuatro fichas para atornillar los cables de los motores y seis pines:
 
 * Dos de control PWM para el motor A (A-IA, A-IB).
-* Dos para el motor B (idem, B-IA, B-IB).
+* Dos para el motor B (B-IA, B-IB).
 * Dos de alimentación desde las pilas o baterías (VCC, GND).
 
 ## Control del Módulo L9110
