@@ -30,7 +30,7 @@ Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad 
 Librería para usar el driver de motores L298N con 6 pines de control. Los archivos de librería L298N.h y L298N.cpp deben estar en la carpeta de librerías personales de Arduino.Las funciones de esa librería son L298N:
 1. nombredelobjeto(IN1, IN2, IN3, IN4, ENA, ENB); // para crear el objeto que se usará luego declarando los pines de Arduino:
 2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
-3. nombredelobjeto.reverse(l,r,t); // idem hacia atrás
+3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atras con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o nevativo para girar a derecha e izquierda)
 5. nombredelobjeto.brake(t); // detiene durante un tiempo t los dos motores
 # •Driver L9110
@@ -54,3 +54,10 @@ El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B 
 ### Librerias del Módulo L9110
 * [L9110.cpp](https://github.com/felixstdp/sapoconcho/blob/master/L9110.cpp)
 * [L9110.h](https://github.com/felixstdp/sapoconcho/blob/master/L9110.h)
+
+Librería para usar el driver de motores L9110 con 4 pines de control. Los archivos de librería L9110.h y L9110.cpp deben estar en la carpeta de librerías personales de Arduino.Las funciones de esa librería son L9110:
+1. nombredelobjeto(IN1, IN2, IN3, IN4, ENA, ENB); // para crear el objeto que se usará luego declarando los pines de Arduino:
+2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
+3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atras con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
+4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o nevativo para girar a derecha e izquierda)
+5. nombredelobjeto.brake(t); // detiene durante un tiempo t los dos motores
