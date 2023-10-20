@@ -35,6 +35,8 @@ Librería para usar el driver de motores L298N con 6 pines de control. Los archi
 3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atrás con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
 5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
+
+[Rasberry Pi](https://maker.pro/raspberry-pi/tutorial/how-to-control-a-dc-motor-with-an-l298-controller-and-raspberry-pi)
 # •Driver L9110
 ##  Módulo Controlador de Motores L9110
 
