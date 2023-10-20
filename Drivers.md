@@ -26,8 +26,8 @@ Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad 
 
 ### Librería del Módulo L298N
 Arduino:
-* [L298N.cpp](https://github.com/felixstdp/drivers/blob/master/L298N/L298N.cpp)
-* [L298N.h](https://github.com/felixstdp/drivers/blob/master/L298N/L298N.h)
+* [L298N.cpp](https://github.com/Santino123121/ArduinoMotores/blob/main/L298N-Librerias/L298N.cpp)
+* [L298N.h](https://github.com/Santino123121/ArduinoMotores/blob/main/L298N-Librerias/L298N.h)
 
 Librería para usar el driver de motores L298N con 6 pines de control. Los archivos de librería L298N.h y L298N.cpp deben estar en la carpeta de librerías personales de Arduino. Las funciones de esa librería son L298N:
 1. nombredelobjeto(IN1, IN2, IN3, IN4, ENA, ENB); // para crear el objeto que se usará luego declarando los pines de Arduino:
@@ -55,8 +55,8 @@ El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B 
 
 ### Librería del Módulo L9110
 Arduino:
-* [L9110.cpp](https://github.com/felixstdp/sapoconcho/blob/master/L9110.cpp)
-* [L9110.h](https://github.com/felixstdp/sapoconcho/blob/master/L9110.h)
+* [L9110.cpp](https://github.com/Santino123121/ArduinoMotores/blob/main/L9110-Librerias/L9110.cpp)
+* [L9110.h](https://github.com/Santino123121/ArduinoMotores/blob/main/L9110-Librerias/L9110.h)
 
 Librería para usar el driver de motores L9110 con 4 pines de control. Los archivos de librería L9110.h y L9110.cpp deben estar en la carpeta de librerías personales de Arduino.Las funciones de esa librería son L9110:
 1. nombredelobjeto(aia, aib, bia, bib); // para crear el objeto que se usará luego declarando los pines de Arduino:
