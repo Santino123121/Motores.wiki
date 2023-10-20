@@ -65,6 +65,7 @@ Librería para usar el driver de motores L9110 con 4 pines de control. Los archi
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
 5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
 
+[Rasberry Pi](https://github.com/Kidde82/raspberry-pi-dc-motor-pwm/blob/master/README.md)
 # •Shield Ardumoto
 El módulo Shield Ardumoto es un módulo [L298N](#driver-l298n) premontado en una shield de Sparkfun para Arduino, donde las líneas de control ya están cableadas en las pistas de la shield, siendo mas compacto y teniendo un funcionamiento igual al modulo [L298N](#driver-l298n), una vez puesta sobre un Arduino UNO o un microcontrolador similar a este sólo hay que conectar la alimentación y los motores, llegando a valer aproximadamente unos 10 dólares.
 
