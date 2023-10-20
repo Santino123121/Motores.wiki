@@ -34,7 +34,7 @@ Librería para usar el driver de motores L298N con 6 pines de control. Los archi
 2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atrás con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
-5. nombredelobjeto.brake(t); // detiene durante un tiempo t los dos motores
+5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
 # •Driver L9110
 ##  Módulo Controlador de Motores L9110
 
@@ -63,7 +63,7 @@ Librería para usar el driver de motores L9110 con 4 pines de control. Los archi
 2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atrás con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
 4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
-5. nombredelobjeto.brake(t); // detiene durante un tiempo t los dos motores
+5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
 
 # •Shield Ardumoto
 El módulo Shield Ardumoto es un módulo [L298N](#driver-l298n) premontado en una shield de Sparkfun para Arduino, donde las líneas de control ya están cableadas en las pistas de la shield, siendo mas compacto y teniendo un funcionamiento igual al modulo [L298N](#driver-l298n), una vez puesta sobre un Arduino UNO o un microcontrolador similar a este sólo hay que conectar la alimentación y los motores, llegando a valer aproximadamente unos 10 dólares.
