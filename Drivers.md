@@ -5,7 +5,8 @@ El módulo L298N es un motor driver con un doble puente H que nos permite maneja
 El módulo contiene además un regulador de voltaje de 5V (regulador LM7805) y un jumper que activa el regulador, lo que nos permite alimentar el módulo de 2 maneras diferentes dependiendo del voltaje que necesiten nuestros motores para funcionar.
 ## Partes de un L298N
 
-![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/e766ca54-52ce-4bbf-bd9a-9cadc91b5054)
+![image](https://github.com/Santino123121/ArduinoMotores/assets/147212080/c3265547-b95f-4282-a419-16eb26ecd5e5)
+
 * Bornera de 3 pines para la alimentación del módulo (+12V, GND y +5V).
 * Conector de 2 pines para el jumper de control del regulador de voltaje.
 * Conector de 6 pines para el ingreso de señales TTL para el control de los motores (ENA, IN1, IN2, IN3, IN4 y ENB)
@@ -40,7 +41,7 @@ Librería para usar el driver de motores L298N con 6 pines de control. Los archi
 El módulo L9110 es un motor driver con un doble puente H que nos permite manejar dos motores DC de entre 2,5V y 12V y de hasta 800 miliamperios, controlando el sentido de giro de nuestros motores, compatible con cualquier placa arduino y Raspberry Pi,y valiendo aproximadamente unos 3 dolares.
 
 ## Partes de un L9110
-![image](https://github.com/Santino123121/Motores_Arduino/assets/147212080/d3f961c0-1837-45cf-9c09-3afe8b0c800a)
+![image](https://github.com/Santino123121/ArduinoMotores/assets/147212080/f64dfc13-3ae7-4f96-961b-2dbaa520ff52)
 
 La típica placa doble tiene cuatro fichas para atornillar los cables de los motores y seis pines:
 
