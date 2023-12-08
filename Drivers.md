@@ -24,18 +24,6 @@ El módulo L298N se controla desde una bornera de 6 pines. Los pines IN1, IN2 co
 
 Los pines ENA y ENB tienen un jumper a +5V y sirven para controlar la velocidad de los motores ingresando una señal PWM. Si no deseamos controlar la velocidad del motor debemos conectar el jumper, por el contrario, si queremos controlar la velocidad debermos retirar el jumper.
 
-### Librería del Módulo L298N
-Arduino:
-* [L298N.cpp](https://github.com/Santino123121/ArduinoMotores/blob/main/L298N-Librerias/L298N.cpp)
-* [L298N.h](https://github.com/Santino123121/ArduinoMotores/blob/main/L298N-Librerias/L298N.h)
-
-Librería para usar el driver de motores L298N con 6 pines de control. Los archivos de librería L298N.h y L298N.cpp deben estar en la carpeta de librerías personales de Arduino. Las funciones de esa librería son L298N:
-1. nombredelobjeto(IN1, IN2, IN3, IN4, ENA, ENB); // para crear el objeto que se usará luego declarando los pines de Arduino:
-2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
-3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atrás con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
-4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
-5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
-
 [Rasberry Pi](https://maker.pro/raspberry-pi/tutorial/how-to-control-a-dc-motor-with-an-l298-controller-and-raspberry-pi)
 # •Driver L9110
 ##  Módulo Controlador de Motores L9110
@@ -55,17 +43,6 @@ La típica placa doble tiene cuatro fichas para atornillar los cables de los mot
 
 El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B corresponden a las entradas de la bornera del MOTOR A (OUT1 y OUT2). Mientras que B-1A, B-1B permiten controlar las entradas de la bornera del MOTOR B (OUT3 y OUT4) respectivamente.
 
-### Librería del Módulo L9110
-Arduino:
-* [L9110.cpp](https://github.com/Santino123121/ArduinoMotores/blob/main/L9110-Librerias/L9110.cpp)
-* [L9110.h](https://github.com/Santino123121/ArduinoMotores/blob/main/L9110-Librerias/L9110.h)
-
-Librería para usar el driver de motores L9110 con 4 pines de control. Los archivos de librería L9110.h y L9110.cpp deben estar en la carpeta de librerías personales de Arduino.Las funciones de esa librería son L9110:
-1. nombredelobjeto(aia, aib, bia, bib); // para crear el objeto que se usará luego declarando los pines de Arduino:
-2. nombredelobjeto.forward(l,r,t); // movimiento hacia adelante con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
-3. nombredelobjeto.reverse(l,r,t); // movimiento hacia atrás con r,l velocidad de las ruedas izquierda y derecha, durante t tiempo en ms
-4. nombredelobjeto.rotate(v,t); // gira con velocidad v durante un tiempo t (positivo o negativo para girar a derecha e izquierda)
-5. nombredelobjeto.brake(t); // detiene durante un tiempo los dos motores
 
 [Rasberry Pi](https://github.com/Kidde82/raspberry-pi-dc-motor-pwm/blob/master/README.md)
 # •Shield Ardumoto
