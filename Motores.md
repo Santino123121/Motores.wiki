@@ -15,3 +15,5 @@ El principal inconveniente que tienen estos motores es el mantenimiento costoso 
 ## ¿Qué es un motor DC con caja reductora?
 Es un dispositivo electromecánico que te permite reducir la velocidad del motor, traduciéndolo a una velocidad menor pero con una fuerza mecánica mayor. Este Motorreductor es ideal para crear tu propio auto robot y para la creación de plataformas robóticas.
 
+# Servomotor
+[Raspberry Pi](https://youtu.be/xHDT4CwjUQE)
