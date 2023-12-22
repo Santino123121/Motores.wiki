@@ -1,5 +1,5 @@
 # Motor DC (Corriente Continua)
-## ¿Como funciona?
+## ¿Cómo funciona?
 El principio de funcionamiento de los motores eléctricos de corriente continua se basa en la repulsión que ejercen los polos magnéticos de un imán permanente cuando interactúan con los polos magnéticos de un electroimán que se encuentra montado en un eje. Este electroimán se denomina “rotor” y su eje le permite girar libremente entre los polos magnéticos norte y sur del imán permanente situado dentro de la carcasa o cuerpo del motor.
 
 ![image](https://github.com/Santino123121/Motores/assets/147212080/fd67c89a-4a6c-4505-891b-151803af974b)
@@ -15,5 +15,63 @@ El principal inconveniente que tienen estos motores es el mantenimiento costoso 
 ## ¿Qué es un motor DC con caja reductora?
 Es un dispositivo electromecánico que te permite reducir la velocidad del motor, traduciéndolo a una velocidad menor pero con una fuerza mecánica mayor. Este Motorreductor es ideal para crear tu propio auto robot y para la creación de plataformas robóticas.
 
-# Servomotor
+# Servomotor Análogo
+## ¿Qué es y cómo funciona un Servomotor?
+Un motor servo es un dispositivo actuador que tiene la capacidad de ubicarse en cualquier posición dentro de su rango de operación, y de mantenerse estable en dicha posición.
+
+![image](https://github.com/Santino123121/Motores/assets/147212080/5cdc45e4-1530-41fb-83e5-ecd16e14691a)
+
+Internamente un servomotor está constituido por un motor de corriente continua, acoplado a un reductor para reducir la velocidad de giro, junto con la electrónica necesaria para controlar su posición. Internamente un servomotor frecuentemente consta de un mecanismo reductor. Por tanto proporcionan un alto par y un alto grado de precisión (incluso décimas de grado). Por lo contrario, las velocidades de giro son pequeñas frente a los motores de corriente continua
+
+## Tipos de Servomotores
+Existen dos tipos de servomotores: analógicos y digitales, ambos son iguales a nivel de usuario, tienen la misma estructura y se controlan con las mismas señales PWM.
+La principal diferencia entre ellos radica en la adición de un microprocesador en el circuito de control de los servomotores digitales. Este microprocesador se encarga de procesar la señal PWM de entrada y de controlar el motor mediante pulsos con una frecuencia 10 veces superior a los servos analógicos.
+
+Sus principales ventajas y desventajas son:
+### Servos analógicos
+Ventajas:
+1. Menos costoso
+2. Menor consumo de energía
+3. Ruido audible de baja frecuencia
+
+Desventajas:
+1. Respuesta lenta
+2. Gran zona de banda muerta de 8us
+3. Torque de retención débil
+4. Baja resolución: 256-512 pasos
+
+### Aplicaciones típicas: 
+• Aire > Aviones deportivos y a escala
+• Superficie > Coches y camiones deportivos nivel 1/10
+
+### Servos digitales
+Ventajas:
+1. Respuesta rápida y precisa
+1. Excelente poder de retención: 3 a 5 veces el par de parada
+1. Zona de banda muerta 1us: 8 veces mejor centrado
+1. Excelente resolución para controles fluidos: 2048-4096 pasos
+
+Desventajas:
+1. Más caro  
+1. Mayor consumo de energía
+1. Ruido audible de alta frecuencia
+
+### Aplicaciones típicas: 
+• Aire > Aeronaves 3D y de patrones de todos los tamaños, jets y modelos a mayor escala
+• Superficie > Autos y camionetas de alto rendimiento de todos los tamaños
+
+## Características del Servomotor SG90
+* Velocidad de operación sin carga:
+* 0.12 segundos / 60 grados (4.8V)
+* 0.10 segundos / 60 grados (6.0V)
+* Par de torsión: 1.6kg · cm (4.8V)
+* Temperatura de funcionamiento: -30 a +60 grados Celsius
+* Ajustes de zona muerta: 5 microsegundos.
+* Voltaje de funcionamiento: 3.5V ~ 6V
+* Longitud del cable: 25cm
+* Tamaño: 23x12.2x29mm
+* Peso: 13g
+* Función: Para Barco / Coche / Avión / Helicóptero / Robot
+* Servo: Servo analógico.
+
 [Raspberry Pi](https://youtu.be/xHDT4CwjUQE)
