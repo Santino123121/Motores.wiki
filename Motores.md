@@ -44,6 +44,7 @@ Desventajas:
 
 ### Aplicaciones típicas: 
 • Aire > Aviones deportivos y a escala
+
 • Superficie > Coches y camiones deportivos nivel 1/10
 
 ### Servos digitales
@@ -60,6 +61,7 @@ Desventajas:
 
 ### Aplicaciones típicas: 
 • Aire > Aeronaves 3D y de patrones de todos los tamaños, jets y modelos a mayor escala
+
 • Superficie > Autos y camionetas de alto rendimiento de todos los tamaños
 
 ## Características del Servomotor SG90
