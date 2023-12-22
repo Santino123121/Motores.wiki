@@ -27,6 +27,8 @@ Internamente un servomotor está constituido por un motor de corriente continua,
 Existen dos tipos de servomotores: analógicos y digitales, ambos son iguales a nivel de usuario, tienen la misma estructura y se controlan con las mismas señales PWM.
 La principal diferencia entre ellos radica en la adición de un microprocesador en el circuito de control de los servomotores digitales. Este microprocesador se encarga de procesar la señal PWM de entrada y de controlar el motor mediante pulsos con una frecuencia 10 veces superior a los servos analógicos.
 
+![image](https://github.com/Santino123121/Motores/assets/147212080/521c934a-0689-4c21-a125-945a784287c7)
+
 Sus principales ventajas y desventajas son:
 ### Servos analógicos
 Ventajas:
