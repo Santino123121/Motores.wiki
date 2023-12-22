@@ -15,7 +15,7 @@ El principal inconveniente que tienen estos motores es el mantenimiento costoso 
 ## ¿Qué es un motor DC con caja reductora?
 Es un dispositivo electromecánico que te permite reducir la velocidad del motor, traduciéndolo a una velocidad menor pero con una fuerza mecánica mayor. Este Motorreductor es ideal para crear tu propio auto robot y para la creación de plataformas robóticas.
 
-# Servomotor Análogo
+# Servomotor
 ## ¿Qué es y cómo funciona un Servomotor?
 Un motor servo es un dispositivo actuador que tiene la capacidad de ubicarse en cualquier posición dentro de su rango de operación, y de mantenerse estable en dicha posición.
 
