@@ -49,6 +49,3 @@ El módulo L9110 se controla desde una bornera de 4 pines. Los pines A-1A, A-1B 
 El módulo Shield Ardumoto es un módulo [L298N](#driver-l298n) premontado en una shield de Sparkfun para Arduino, donde las líneas de control ya están cableadas en las pistas de la shield, siendo mas compacto y teniendo un funcionamiento igual al modulo [L298N](#driver-l298n), una vez puesta sobre un Arduino UNO o un microcontrolador similar a este sólo hay que conectar la alimentación y los motores, llegando a valer aproximadamente unos 10 dólares.
 
 ![image](https://github.com/Santino123121/ArduinoMotores/assets/147212080/16abd026-c37a-4068-9a0f-23f86e4f5b93)
-
-
-[Mas drivers](https://www.youtube.com/watch?v=ygrsIqWOh3Y)
