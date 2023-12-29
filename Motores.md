@@ -15,6 +15,14 @@ El principal inconveniente que tienen estos motores es el mantenimiento costoso 
 ## ¿Qué es un motor DC con caja reductora?
 Es un dispositivo electromecánico que te permite reducir la velocidad del motor, traduciéndolo a una velocidad menor pero con una fuerza mecánica mayor. Este Motorreductor es ideal para crear tu propio auto robot y para la creación de plataformas robóticas.
 
+## Lista de motores DC
+
+* [Motor DC con alto torque/velocidad media](https://es.aliexpress.com/item/1005006210112297.html?spm=a2g0o.detail.0.0.13e01p3r1p3rVg&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40000.327270.0&scm_id=1007.40000.327270.0&scm-url=1007.40000.327270.0&pvid=8030b7b3-88b4-41f2-b91d-67be01c01268&_t=gps-id:pcDetailTopMoreOtherSeller,scm-url:1007.40000.327270.0,pvid:8030b7b3-88b4-41f2-b91d-67be01c01268,tpp_buckets:668%232846%238108%231977&pdp_npi=4%40dis%21ARS%213278.01%212622.41%21%21%2129.00%21%21%402103244b17032893245111655e014c%2112000036293407121%21rec%21AR%21%21AB&search_p4p_id=202312221555245435128896477133480422_2)
+
+* [Motor DC con alto torque/velocidad media](https://es.aliexpress.com/item/1005005256345408.html?spm=a2g0o.productlist.main.17.467266b2URfVG7&algo_pvid=4418af1b-28bc-465d-8cca-038d9a57d7e3&aem_p4p_detail=202312221542273017028215009340003628206&algo_exp_id=4418af1b-28bc-465d-8cca-038d9a57d7e3-8&pdp_npi=4%40dis%21ARS%211750.91%211190.26%21%21%2115.49%21%21%402101e54417032885474331829eace5%2112000032381282628%21sea%21AR%210%21AB&curPageLogUid=ImhYvTtTQVT9&search_p4p_id=202312221542273017028215009340003628206_9)
+
+* [Brushless DC Motor con velocidad alta/medio torque](https://www.dfrobot.com/product-1364.html)
+
 # Servomotor
 ## ¿Qué es y cómo funciona un Servomotor?
 Un motor servo es un dispositivo actuador que tiene la capacidad de ubicarse en cualquier posición dentro de su rango de operación, y de mantenerse estable en dicha posición.
@@ -79,7 +87,3 @@ Desventajas:
 * Servo: Servo analógico.
 
 [Raspberry Pi](https://youtu.be/xHDT4CwjUQE)
-https://es.aliexpress.com/item/1005006210112297.html?spm=a2g0o.detail.0.0.13e01p3r1p3rVg&gps-id=pcDetailTopMoreOtherSeller&scm=1007.40000.327270.0&scm_id=1007.40000.327270.0&scm-url=1007.40000.327270.0&pvid=8030b7b3-88b4-41f2-b91d-67be01c01268&_t=gps-id:pcDetailTopMoreOtherSeller,scm-url:1007.40000.327270.0,pvid:8030b7b3-88b4-41f2-b91d-67be01c01268,tpp_buckets:668%232846%238108%231977&pdp_npi=4%40dis%21ARS%213278.01%212622.41%21%21%2129.00%21%21%402103244b17032893245111655e014c%2112000036293407121%21rec%21AR%21%21AB&search_p4p_id=202312221555245435128896477133480422_2
-
-
-https://es.aliexpress.com/item/1005005256345408.html?spm=a2g0o.productlist.main.17.467266b2URfVG7&algo_pvid=4418af1b-28bc-465d-8cca-038d9a57d7e3&aem_p4p_detail=202312221542273017028215009340003628206&algo_exp_id=4418af1b-28bc-465d-8cca-038d9a57d7e3-8&pdp_npi=4%40dis%21ARS%211750.91%211190.26%21%21%2115.49%21%21%402101e54417032885474331829eace5%2112000032381282628%21sea%21AR%210%21AB&curPageLogUid=ImhYvTtTQVT9&search_p4p_id=202312221542273017028215009340003628206_9
