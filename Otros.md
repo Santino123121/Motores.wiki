@@ -31,7 +31,7 @@ Para transmitir una señal, ya sea analógica o digital, se debe modular para qu
 
 ![image](https://github.com/Santino123121/Motores/assets/147212080/bf857b45-684d-4775-925f-09d44e561c79)
 
-##¿Para qué se usa PWM?
+## ¿Para qué se usa PWM?
 Esta modulación es muy usada para controlar la cantidad de energía que se envía a una carga, es una técnica utilizada para regular la velocidad de giro de los motores, regulación de intensidad luminosa, controles de elementos termoeléctricos o controlar fuentes conmutadas entre otros usos.
 
 La mayoría de los automatismos, incluido Arduino, no son capaces de proporcionar una señal analógica. Sólo pueden proporcionar una salida digital de -Vcc o Vcc. (por ejemplo, 0V y 5V). Entonces, para conseguir una señal analógica, la mayoría de los automatismos usan PWM. Se usa esta técnica porque como se ve en los ejemplos anteriores, no siempre quieres un valor digital de la señal (ON/OFF), si no que necesitaremos proporcionar un valor analógico de tensión que usarán para las aplicaciones deseadas.
