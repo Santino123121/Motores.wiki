@@ -24,3 +24,10 @@ Mientras monitoreamos cada pin que se conecta o desconecta a tierra, podemos det
 La siguiente imagen muestra las conexiones
 
 ![image](https://github.com/Santino123121/Motores/assets/147212080/142f0eb8-b185-40d5-baa8-22ee3b22c612)
+
+# PWM(Modulación por ancho de pulsos)
+## ¿Qué es?
+Para transmitir una señal, ya sea analógica o digital, se debe modular para que sea transmitida sin perder potencia o sufrir distorsión por interferencias. El PWM es una técnica que se usa para transmitir señales analógicas cuya señal portadora será digital. En esta técnica se modifica el ciclo de trabajo de una señal periódica (una senoidal o una cuadrada, por ejemplo), ya sea para transmitir información a través de un canal de comunicaciones o para controlar la cantidad de energía que se envía a una carga. El ciclo de trabajo (duty cycle) de una señal periódica es el ancho de su parte positiva, en relación con el período. Está expresado en porcentaje, por tanto, un duty cycle de 10% indica que está 10 de 100 a nivel alto.
+
+![image](https://github.com/Santino123121/Motores/assets/147212080/bf857b45-684d-4775-925f-09d44e561c79)
+
